@@ -1,0 +1,22 @@
+# Privacy-first allowlist: ignore everything by default.
+*
+
+# Public repository files explicitly allowed.
+!.gitignore
+!README.md
+!LICENSE
+
+# Never commit local secrets, even if this allowlist is expanded later.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+
+# Never commit customer registration materials or identity documents.
+收集资料/
+*_注册信息.txt
+C_D盘清理候选清单_*.md
